@@ -1,0 +1,7 @@
+n1=int(input("entrez le premier nbr ="))
+n2=int(input("entrez le deuxieme nbr="))
+print("laddition",n1+n2) 
+print("soustraction ",n1-n2) 
+print("produit",n1*n2)
+print("le qotient est ",n1/n2)
+print("le modulo est",n1%n2) 
